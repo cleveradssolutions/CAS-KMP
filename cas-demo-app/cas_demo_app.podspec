@@ -8,7 +8,7 @@ Pod::Spec.new do |spec|
     spec.summary                  = 'CAS KMP Demo app'
     spec.vendored_frameworks      = 'build/cocoapods/framework/CASDemoApp.framework'
     spec.libraries                = 'c++'
-    spec.ios.deployment_target    = '13.0'
+    spec.ios.deployment_target    = '15.0'
     if !Dir.exist?('build/cocoapods/framework/CASDemoApp.framework') || Dir.empty?('build/cocoapods/framework/CASDemoApp.framework')
         raise "
         Kotlin framework 'CASDemoApp' doesn't exist yet, so a proper Xcode project can't be generated.
