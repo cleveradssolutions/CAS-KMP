@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
     spec.name                     = 'cas_kmp'
-    spec.version                  = '4.8.3'
+    spec.version                  = '4.9.0'
     spec.homepage                 = 'https://cas.ai'
     spec.source                   = { :http=> ''}
     spec.authors                  = 'Clever Ads Solutions LTD'
@@ -9,7 +9,7 @@ Pod::Spec.new do |spec|
     spec.vendored_frameworks      = 'build/cocoapods/framework/CAS_KMP.framework'
     spec.libraries                = 'c++'
     spec.ios.deployment_target    = '15.0'
-    spec.dependency 'CleverAdsSolutions-Base', '4.8.3'
+    spec.dependency 'CleverAdsSolutions-Base', '4.9.0'
     if !Dir.exist?('build/cocoapods/framework/CAS_KMP.framework') || Dir.empty?('build/cocoapods/framework/CAS_KMP.framework')
         raise "
         Kotlin framework 'CAS_KMP' doesn't exist yet, so a proper Xcode project can't be generated.

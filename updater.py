@@ -65,10 +65,10 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 # CAS.AI SDK, used by the Android dependencies, the CAS Gradle plugin and the iOS pods.
-CAS_VERSION = "4.8.3"
+CAS_VERSION = "4.9.0"
 
 # Published version of this library.
-PLUGIN_VERSION = "4.8.3"
+PLUGIN_VERSION = "4.9.0"
 
 # ---------------------------------------------------------------------------
 
